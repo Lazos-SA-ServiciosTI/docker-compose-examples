@@ -30,7 +30,7 @@ services:
       - ./wordpress:/var/www/html
 
   db:
-    image: mariadb:13.0
+    image: mariadb:13.1
     restart: unless-stopped
     environment:
       TZ: America/Santiago
